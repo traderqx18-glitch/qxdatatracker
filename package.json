@@ -1,0 +1,20 @@
+{
+  "name": "binary-king-proxy",
+  "version": "1.0.0",
+  "description": "PocketOption WebSocket Proxy for Binary King",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "http-proxy-middleware": "^3.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
